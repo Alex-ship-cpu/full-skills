@@ -4,7 +4,6 @@
 </picture>
 
 <p>
-  <a href="https://github.com/Alex-ship-cpu/full-skills/actions/workflows/validate.yml"><img alt="Validate" src="https://github.com/Alex-ship-cpu/full-skills/actions/workflows/validate.yml/badge.svg"></a>
   <a href="CHANGELOG.md"><img alt="Version 0.1.0" src="https://img.shields.io/badge/version-0.1.0-4A57E8"></a>
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-12A06A"></a>
   <a href="CONTRIBUTING.md"><img alt="PRs welcome" src="https://img.shields.io/badge/PRs-welcome-191C38"></a>
