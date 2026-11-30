@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <title>Full: every task through the right skills, in the right order</title>
+  <text x="34" y="104" font-family="'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="104" font-weight="700" letter-spacing="-3" fill="#191C38">Full</text>
+  <text x="232" y="104" font-family="'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="34" fill="#4A5070">for Claude Code</text>
+  <text x="38" y="150" font-family="'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="27" fill="#4A5070">Every task, through the right skills, in the right order.</text>
+  <line x1="70.0" y1="214" x2="953.3333333333334" y2="214" stroke="#4A57E8" stroke-width="10" stroke-linecap="round"/>
+  <line x1="953.3333333333334" y1="214" x2="1130.0" y2="214" stroke="#12A06A" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="70.0" cy="214" r="13" fill="#4A57E8"/>
+  <text x="70.0" y="270" text-anchor="middle" font-family="'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#191C38">Your task</text>
+  <circle cx="246.66666666666666" cy="214" r="13" fill="#FFFFFF" stroke="#4A57E8" stroke-width="6"/>
+  <text x="246.66666666666666" y="270" text-anchor="middle" font-family="'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#191C38">Understand</text>
+  <circle cx="423.3333333333333" cy="214" r="13" fill="#FFFFFF" stroke="#4A57E8" stroke-width="6"/>
+  <text x="423.3333333333333" y="270" text-anchor="middle" font-family="'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#191C38">Plan</text>
+  <circle cx="600.0" cy="214" r="13" fill="#FFFFFF" stroke="#4A57E8" stroke-width="6"/>
+  <text x="600.0" y="270" text-anchor="middle" font-family="'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#191C38">Build</text>
+  <circle cx="776.6666666666666" cy="214" r="13" fill="#FFFFFF" stroke="#4A57E8" stroke-width="6"/>
+  <text x="776.6666666666666" y="270" text-anchor="middle" font-family="'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#191C38">Design</text>
+  <circle cx="953.3333333333334" cy="214" r="23" fill="#12A06A"/>
+  <path d="M 943.9242424242425 214.52272727272728 L 950.719696969697 221.3181818181818 L 963.7878787878789 206.6818181818182" fill="none" stroke="#FFFFFF" stroke-width="4.809090909090909" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="953.3333333333334" y="270" text-anchor="middle" font-family="'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#0E8A5C">Verify</text>
+  <circle cx="1130.0" cy="214" r="13" fill="#191C38"/>
+  <text x="1130.0" y="270" text-anchor="middle" font-family="'TeX Gyre Heros', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#191C38">Ship</text>
+</svg>

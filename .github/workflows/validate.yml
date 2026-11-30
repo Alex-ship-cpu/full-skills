@@ -1,0 +1,25 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Check Skill Cards and catalog
+        run: node scripts/catalog.mjs --check
+
+      - name: Validate the plugin with Claude Code
+        run: npx -y @anthropic-ai/claude-code plugin validate . --strict

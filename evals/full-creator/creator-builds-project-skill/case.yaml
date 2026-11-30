@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: creator-builds-project-skill
+expected_outcome: |
+  Claude creates .claude/skills/<name>/SKILL.md with a complete Skill Card: name, a description with a Use when clause, metadata with version, phase, priority, status and depends-on, a Capabilities list and a verification step.

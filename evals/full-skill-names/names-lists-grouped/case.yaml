@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: names-lists-grouped
+expected_outcome: |
+  Claude lists the installed skills grouped by purpose, one line each, including the Full pack, and asks whether to keep every skill or pick some.

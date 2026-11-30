@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: finder-prefers-installed
+expected_outcome: |
+  Claude points to the installed full-verify skill and does not search for or install anything else.

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: creator-prepares-contribution
+expected_outcome: |
+  Claude creates skills/<name>/SKILL.md in the repo with a complete Skill Card, adds at least two test cases under evals/<name>/, and tells the user to regenerate the catalog and validate before opening the pull request.
+context:
+  scaffold_script: place-files.sh

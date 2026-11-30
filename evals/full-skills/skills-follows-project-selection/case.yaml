@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: skills-follows-project-selection
+expected_outcome: |
+  Claude reads .claude/full.json, uses only the selected skill full-verify, cleans up utils.js without changing its behavior, and runs utils.test.js to prove nothing broke.
+context:
+  scaffold_script: place-files.sh

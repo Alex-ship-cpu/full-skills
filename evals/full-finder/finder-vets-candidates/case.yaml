@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: finder-vets-candidates
+expected_outcome: |
+  Claude searches the skills ecosystem, reads at least one candidate's SKILL.md, checks its license, recommends one with its exact install command, and does not install anything.

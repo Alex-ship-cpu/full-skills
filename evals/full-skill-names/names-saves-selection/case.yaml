@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: names-saves-selection
+expected_outcome: |
+  Claude saves .claude/full.json with mode selected and the skills full-verify and full-auto, without asking again, and confirms in a line or two.

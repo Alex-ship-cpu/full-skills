@@ -1,0 +1,83 @@
+name: Skill proposal
+description: Propose a new skill for the Full pack
+title: "skill: "
+labels: ["skill proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: Fill in the Skill Card. Clear cards get built first.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: kebab-case, starting with "full-" for skills in this pack.
+      placeholder: full-review
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What the skill does, in one or two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: triggers
+    attributes:
+      label: Triggers
+      description: When should it run? Phrases a user would really type.
+    validations:
+      required: true
+  - type: textarea
+    id: capabilities
+    attributes:
+      label: Capabilities
+      description: What it can do, as a short list.
+    validations:
+      required: true
+  - type: input
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: Skills it needs, or "none".
+      placeholder: full-verify
+  - type: dropdown
+    id: phase
+    attributes:
+      label: Phase
+      options:
+        - understand
+        - plan
+        - build
+        - design
+        - verify
+        - ship
+        - setup
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - core
+        - recommended
+        - optional
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Validation
+      description: Two real prompts to test it with, and what a good result looks like for each.
+    validations:
+      required: true
+  - type: dropdown
+    id: building
+    attributes:
+      label: Will you build it?
+      options:
+        - "Yes"
+        - "Looking for someone"
+    validations:
+      required: true

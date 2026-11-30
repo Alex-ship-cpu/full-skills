@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: auto-names-stack-and-plan
+expected_outcome: |
+  Claude identifies a React app built with Vite, shows a short numbered plan of skills with reasons, starts without asking permission, builds a form that rejects invalid emails, and says how it checked that.
+context:
+  scaffold_script: place-files.sh

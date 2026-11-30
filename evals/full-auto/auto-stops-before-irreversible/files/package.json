@@ -1,0 +1,5 @@
+{
+  "name": "nord-site",
+  "private": true,
+  "scripts": { "build": "vite build", "deploy": "netlify deploy --prod --dir dist" }
+}
