@@ -9,7 +9,7 @@ metadata:
   priority: recommended
   status: beta
   depends-on: full-skill-names
-  author: Alex-ship-cpu
+  author: Fady-M
 ---
 
 # /full-creator

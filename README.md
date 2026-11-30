@@ -12,7 +12,7 @@
 **Full is the conductor for your Claude Code skills.** You already have good ones: Claude Code's built-in skills, community packs, your own. Full makes Claude use the right one at every step of a task, in the right order, and nothing is called done until it's verified.
 
 ```
-/plugin marketplace add Alex-ship-cpu/full-skills
+/plugin marketplace add Fady-M/full-skills
 /plugin install full@full-skills
 ```
 
@@ -107,7 +107,7 @@ No, and nothing can: every session starts fresh. Full keeps the cost low instead
 It's built to. The session hook only reads a file with `cat`, which exists in Git Bash and as an alias in PowerShell, and the catalog script is plain Node.js. So far it has been tested on Linux; if anything breaks on your system, open a bug report.
 
 **Can I use it on claude.ai?**
-The commands need the Claude Code plugin. `full-verify` and `full-finder` are plain skills: install them with `npx skills add Alex-ship-cpu/full-skills --skill full-verify -a claude-code`, or upload them as skills on claude.ai.
+The commands need the Claude Code plugin. `full-verify` and `full-finder` are plain skills: install them with `npx skills add Fady-M/full-skills --skill full-verify -a claude-code`, or upload them as skills on claude.ai.
 
 **How do I add my own skill?**
 Run `/full-creator`. It drafts the skill with a complete Skill Card and saves it for one project, for all projects, or as a pull request here.
@@ -119,7 +119,7 @@ Full's skills never install anything without your yes, and they stop before step
 
 Each skill is one folder, one Skill Card and two test cases, which makes Full easy to contribute to. [CONTRIBUTING.md](CONTRIBUTING.md) walks you through it in 8 steps, and lists the skills we want next. Pick an issue labeled `good first issue`, or propose a skill with the Skill proposal form.
 
-<a href="https://github.com/Alex-ship-cpu/full-skills/graphs/contributors"><img alt="Contributors" src="https://contrib.rocks/image?repo=Alex-ship-cpu/full-skills"></a>
+<a href="https://github.com/Fady-M/full-skills/graphs/contributors"><img alt="Contributors" src="https://contrib.rocks/image?repo=Fady-M/full-skills"></a>
 
 If Full saves you time, a star helps other people find it.
 

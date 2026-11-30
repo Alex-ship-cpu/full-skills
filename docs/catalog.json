@@ -24,7 +24,7 @@
       "priority": "core",
       "status": "beta",
       "version": "0.1.0",
-      "author": "Alex-ship-cpu",
+      "author": "Fady-M",
       "license": "MIT",
       "tests": 2,
       "path": "skills/full-auto/SKILL.md"
@@ -48,7 +48,7 @@
       "priority": "core",
       "status": "beta",
       "version": "0.1.0",
-      "author": "Alex-ship-cpu",
+      "author": "Fady-M",
       "license": "MIT",
       "tests": 2,
       "path": "skills/full-skills/SKILL.md"
@@ -69,7 +69,7 @@
       "priority": "core",
       "status": "beta",
       "version": "0.1.0",
-      "author": "Alex-ship-cpu",
+      "author": "Fady-M",
       "license": "MIT",
       "tests": 2,
       "path": "skills/full-verify/SKILL.md"
@@ -90,7 +90,7 @@
       "priority": "core",
       "status": "beta",
       "version": "0.1.0",
-      "author": "Alex-ship-cpu",
+      "author": "Fady-M",
       "license": "MIT",
       "tests": 2,
       "path": "skills/full-skill-names/SKILL.md"
@@ -112,7 +112,7 @@
       "priority": "recommended",
       "status": "beta",
       "version": "0.1.0",
-      "author": "Alex-ship-cpu",
+      "author": "Fady-M",
       "license": "MIT",
       "tests": 2,
       "path": "skills/full-finder/SKILL.md"
@@ -136,7 +136,7 @@
       "priority": "recommended",
       "status": "beta",
       "version": "0.1.0",
-      "author": "Alex-ship-cpu",
+      "author": "Fady-M",
       "license": "MIT",
       "tests": 2,
       "path": "skills/full-creator/SKILL.md"

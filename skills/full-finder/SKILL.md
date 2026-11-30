@@ -8,7 +8,7 @@ metadata:
   priority: recommended
   status: beta
   depends-on: none
-  author: Alex-ship-cpu
+  author: Fady-M
 ---
 
 # Full finder

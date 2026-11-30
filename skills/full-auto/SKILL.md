@@ -9,7 +9,7 @@ metadata:
   priority: core
   status: beta
   depends-on: full-verify
-  author: Alex-ship-cpu
+  author: Fady-M
 ---
 
 # /full-auto: Claude picks the skills
