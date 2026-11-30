@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "description": "The conductor for your Claude Code skills: routes every task through the right skill, in the right order, and verifies the result before calling it done.",
   "author": {
-    "name": "Alex-ship-cpu",
+    "name": "Fady",
     "url": "https://github.com/Alex-ship-cpu"
   },
   "homepage": "https://github.com/Alex-ship-cpu/full-skills",

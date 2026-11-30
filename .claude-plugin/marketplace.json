@@ -2,7 +2,7 @@
   "name": "full-skills",
   "description": "Full: the conductor for your Claude Code skills. Every task through the right skill, in order, verified before done.",
   "owner": {
-    "name": "Alex-ship-cpu",
+    "name": "Fady",
     "url": "https://github.com/Alex-ship-cpu"
   },
   "plugins": [
