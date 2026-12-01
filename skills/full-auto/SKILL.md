@@ -13,7 +13,7 @@ metadata:
   tags: none
   risk: medium
   conflicts-with: full-skills
-  author: Alex-ship-cpu
+  author: Fady-3m
 ---
 
 # /full-auto: adaptive mode

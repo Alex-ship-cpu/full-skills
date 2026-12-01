@@ -37,7 +37,7 @@
       "risk": "medium",
       "status": "beta",
       "version": "0.2.0",
-      "author": "Alex-ship-cpu",
+      "author": "Fady-3m",
       "license": "MIT",
       "tests": 3,
       "path": "skills/full-auto/SKILL.md"
@@ -74,7 +74,7 @@
       "risk": "medium",
       "status": "beta",
       "version": "0.2.0",
-      "author": "Alex-ship-cpu",
+      "author": "Fady-3m",
       "license": "MIT",
       "tests": 3,
       "path": "skills/full-skills/SKILL.md"
@@ -106,7 +106,7 @@
       "risk": "medium",
       "status": "beta",
       "version": "0.2.0",
-      "author": "Alex-ship-cpu",
+      "author": "Fady-3m",
       "license": "MIT",
       "tests": 2,
       "path": "skills/full-verify/SKILL.md"
@@ -138,7 +138,7 @@
       "risk": "medium",
       "status": "beta",
       "version": "0.2.0",
-      "author": "Alex-ship-cpu",
+      "author": "Fady-3m",
       "license": "MIT",
       "tests": 2,
       "path": "skills/full-skill-names/SKILL.md"
@@ -173,7 +173,7 @@
       "risk": "medium",
       "status": "beta",
       "version": "0.2.0",
-      "author": "Alex-ship-cpu",
+      "author": "Fady-3m",
       "license": "MIT",
       "tests": 2,
       "path": "skills/full-creator/SKILL.md"
@@ -206,7 +206,7 @@
       "risk": "high",
       "status": "beta",
       "version": "0.2.0",
-      "author": "Alex-ship-cpu",
+      "author": "Fady-3m",
       "license": "MIT",
       "tests": 2,
       "path": "skills/full-finder/SKILL.md"

@@ -12,7 +12,7 @@
 **Full is the conductor for your Claude Code skills.** You already have good ones: Claude Code's built-in skills, community packs, your own. Full makes Claude use the right one at every step of a task, in the right order, and nothing is called done until it's verified.
 
 ```
-/plugin marketplace add Alex-ship-cpu/full-skills
+/plugin marketplace add Fady-3m/full-skills
 /plugin install full@full-skills
 ```
 
@@ -142,7 +142,7 @@ The router does: Node.js 18 or newer, which you already have if you installed Cl
 It's built to. The router and the checker are plain Node.js with no dependencies, and the session hook only reads a file with `cat`, which exists in Git Bash and as an alias in PowerShell. The tests are set up to run in CI on Linux, Windows and macOS, but installing and validating Full with Claude Code has only been tried on Linux so far. If anything breaks on your system, open a bug report.
 
 **Can I use it on claude.ai?**
-The commands need the Claude Code plugin. `full-verify` and `full-finder` are plain skills: install them with `npx skills add Alex-ship-cpu/full-skills --skill full-verify -a claude-code`, or upload them as skills on claude.ai.
+The commands need the Claude Code plugin. `full-verify` and `full-finder` are plain skills: install them with `npx skills add Fady-3m/full-skills --skill full-verify -a claude-code`, or upload them as skills on claude.ai.
 
 **How do I add my own skill?**
 Run `/full-creator`. It drafts the skill with a complete Skill Card and saves it for one project, for all projects, or as a pull request here.
@@ -154,7 +154,7 @@ Full never installs anything without your yes, and every step the router marks h
 
 The smallest useful contribution is a line in [`routing.json`](routing.json): a signal for your stack, such as its config file, or task words the router misses, with a test. A new skill is one folder, one Skill Card and two test cases. [CONTRIBUTING.md](CONTRIBUTING.md) walks you through both and lists the skills we want next. Pick an issue labeled `good first issue`, or propose a skill with the Skill proposal form.
 
-<a href="https://github.com/Alex-ship-cpu/full-skills/graphs/contributors"><img alt="Contributors" src="https://contrib.rocks/image?repo=Alex-ship-cpu/full-skills"></a>
+<a href="https://github.com/Fady-3m/full-skills/graphs/contributors"><img alt="Contributors" src="https://contrib.rocks/image?repo=Fady-3m/full-skills"></a>
 
 If Full saves you time, a star helps other people find it.
 

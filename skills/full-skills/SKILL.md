@@ -13,7 +13,7 @@ metadata:
   tags: none
   risk: medium
   conflicts-with: full-auto
-  author: Alex-ship-cpu
+  author: Fady-3m
 ---
 
 # /full-skills: strict mode

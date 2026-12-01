@@ -19,6 +19,7 @@ Every notable change to Full is listed here. The format follows [Keep a Changelo
 - The checker now rejects dependency cycles, one-sided or unknown conflicts, tags and stacks the router doesn't know, and test cases that `claude plugin eval` couldn't load or that check nothing: a `schema_version` without quotes, a case name that doesn't match its folder, graders without their settings block, placeholder graders, and input files that are listed but missing.
 - `full-verify` is always on. A project's selection in `.claude/full.json` can't turn it off, and the skills a selected skill depends on stay on too.
 - `registry.md` is now generated in full from the Skill Cards and `routing.json`, and lists Anthropic's frontend-design skill next to impeccable for design work.
+- The repo moved to [github.com/Fady-3m/full-skills](https://github.com/Fady-3m/full-skills). Install with `/plugin marketplace add Fady-3m/full-skills`; the old address redirects for now.
 - `full-finder` moved from the plan phase to setup, with risk high, since it installs code from the internet, and only with the user's yes.
 
 ### Fixed

@@ -5,10 +5,10 @@
   "description": "The conductor for your Claude Code skills: routes every task through the right skill, in the right order, and verifies the result before calling it done.",
   "author": {
     "name": "Fady",
-    "url": "https://github.com/Alex-ship-cpu"
+    "url": "https://github.com/Fady-3m"
   },
-  "homepage": "https://github.com/Alex-ship-cpu/full-skills",
-  "repository": "https://github.com/Alex-ship-cpu/full-skills",
+  "homepage": "https://github.com/Fady-3m/full-skills",
+  "repository": "https://github.com/Fady-3m/full-skills",
   "license": "MIT",
   "icon": "./docs/assets/icon.png",
   "keywords": [
