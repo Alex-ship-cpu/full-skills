@@ -1,52 +1,71 @@
 ---
 name: full-skills
-description: Runs a task phase by phase, with the right skill at each step. The phases are understand, plan, build, design, verify and ship, and each skill loads only when its phase starts. Use when the user types /full-skills, or asks to use full skills, use all the skills, or work at full or pro level on a task.
+description: Runs a task through every phase in a fixed order and closes each phase with a gate before the next starts. The phases are understand, plan, build, design, verify and ship, and none is skipped without a written reason. Use when the user types /full-skills, or asks to use full skills, use all the skills, or work at full or pro level on a task.
 license: MIT
 compatibility: Claude Code, installed as the Full plugin
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
   phase: all
   priority: core
   status: beta
   depends-on: full-verify
+  applies-to: any
+  tags: none
+  risk: medium
+  conflicts-with: full-auto
   author: Alex-ship-cpu
 ---
 
-# /full-skills
+# /full-skills: strict mode
 
-Work the user's task through the Full pack, one phase at a time, at a professional level.
+Every phase, in a fixed order, each closed by its gate. For a lighter run that does only the phases a task needs, the user runs /full-auto instead; don't run both on one task.
 
 ## Capabilities
 
-- Runs any task through six phases, always in the same order
-- Picks the most specific skill for each phase from the registry and everything installed
-- Loads each skill only when its phase starts, which keeps context and quota low
-- Follows the project's chosen skills in `.claude/full.json`
-- Falls back to the best installed skill when a recommended one is missing
+- Runs every phase in a fixed order: understand, plan, build, design, verify, ship
+- Closes each phase with a written gate before the next one starts
+- Records every skipped phase with its reason, so none is dropped silently
+- Picks each phase's skill with Full's router, following the project's selection in `.claude/full.json`
+- Keeps a task manifest that a new session can resume
 
 Task: $ARGUMENTS
-If that is empty, use the user's latest request. If there is no request at all, ask for it in one question.
+If that is empty and `${CLAUDE_PROJECT_DIR}/.claude/full-task.md` holds an unfinished task, resume it at its first open phase. If there is no task at all, ask for it in one question.
 
-## 1. Load the map, not everything
+## 1. Route
 
-Read `${CLAUDE_PLUGIN_ROOT}/registry.md`, the catalog of skills and phases. Also read these if they exist:
+Pass the task in English, translated if needed, inside single quotes:
 
-- `${CLAUDE_PROJECT_DIR}/.claude/full.json`: the skills the user chose for this project. `"mode": "selected"` means use only the listed skills; `"mode": "full"` or no file means every skill is available.
-- `${CLAUDE_PLUGIN_DATA}/my-skills.md`: skills the user added with /full-creator.
+```bash
+node "${CLAUDE_PLUGIN_ROOT}/scripts/route.mjs" --mode strict --format text --task '<task in English>' --project "${CLAUDE_PROJECT_DIR}" --data "${CLAUDE_PLUGIN_DATA}"
+```
 
-Don't load every skill body up front. A skill stays in context for the rest of the session once it loads, so each one you load "just in case" is a cost paid on every later turn. Load a skill when its phase arrives.
+The output lists all six phases. Each has the skills to **use**, the ones to **pick** from (best first), a reason, a risk and a gate. Install commands for the picks come last. Phases the task gives no sign of needing, such as design with no UI or ship with no release, come back as skip, with the reason. If the router can't run, say so in one line and apply `${CLAUDE_PLUGIN_ROOT}/routing.md` yourself.
 
-## 2. Run the phases in order
+## 2. Write the manifest
 
-1. **Understand.** Restate the goal in one or two sentences and read the files that matter. List what's unknown. Ask only when a wrong guess would be expensive to undo.
-2. **Plan.** For each remaining phase, pick the most specific skill that fits. Show it as a short list: phase, skill, why (one line each). Skip phases that don't apply: a backend script has no design phase.
-3. **Build.** Do the work, invoking the chosen skill with the Skill tool.
-4. **Design.** Anything with a UI or user-facing text gets a design or polish pass with the design skill.
-5. **Verify.** Always. Use full-verify; nothing is called done before it passes.
-6. **Ship.** Summarize what changed, how it was verified and what's left. Use launch or marketing skills only when the task is about releasing or selling something.
+Create `${CLAUDE_PROJECT_DIR}/.claude/full-task.md` from `${CLAUDE_PLUGIN_ROOT}/templates/full-task.md`, with all six phases in its plan table. Strict mode always keeps it. The first time, tell the user in one line, and that they can add it to `.gitignore`.
 
-Tell the user in one line when you move to a new phase. No running commentary inside a phase.
+Show the plan in a few lines (phase, skill, why), then start.
 
-## 3. When the best skill isn't installed
+## 3. Run each phase, then close its gate
 
-If the registry recommends an external skill that isn't in your skill listing, name it and give its install command from the registry, then continue with the best installed alternative. Don't install anything without the user's yes.
+For each phase, in order:
+
+1. Load its skill with the Skill tool when the phase starts, not before: a loaded skill stays in context for the rest of the session. Use the first installed skill under pick that suits the phase; with none, do the phase directly. Say why when you pass over a pick.
+2. Do the phase's work.
+3. Check the gate: the router's gate for the phase, plus every line under "Done when" in the skill that ran, if it has that section. All of them must hold. If one doesn't, keep working on this phase.
+4. Mark the phase done in the manifest, with one line of evidence, tell the user in one line, and move on.
+
+A phase marked skip stays skipped only once understanding the project confirms the reason; otherwise run it. Write every skip and its reason in the manifest. Never skip verify when anything was built.
+
+High-risk phases, ship and any step the router marks high, wait for the user's yes before acting.
+
+## 4. Close
+
+Say what was done, how it was verified, with full-verify's report, and what's left. If a recommended skill wasn't installed, give its install command, and leave the install to the user.
+
+## Done when
+
+- Every phase is marked done or skipped in the manifest, and every skip has its reason
+- Each done phase met its gate, with a line of evidence
+- The final message carries full-verify's report of what was and wasn't verified

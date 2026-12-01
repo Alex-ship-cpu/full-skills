@@ -1,7 +1,7 @@
 {
   "name": "full",
   "displayName": "Full Skills",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "The conductor for your Claude Code skills: routes every task through the right skill, in the right order, and verifies the result before calling it done.",
   "author": {
     "name": "Fady",

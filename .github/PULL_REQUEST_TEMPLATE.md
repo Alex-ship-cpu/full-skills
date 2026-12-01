@@ -1,11 +1,16 @@
 ## What this pull request does
 
-<!-- New skill, improvement to an existing skill, or a registry entry? -->
+<!-- A routing rule, a new skill, an improvement to an existing skill, or a registry entry? -->
 
 ## Skill Card
 
+<!-- Skip this section for a routing rule. -->
+
 - Name:
 - Phase:
+- Applies to:
+- Tags:
+- Risk:
 - Priority:
 - Version:
 
@@ -18,9 +23,9 @@
 
 ## Checklist
 
-- [ ] The Skill Card is complete (`docs/skill-spec.md`)
-- [ ] At least two test cases in `evals/<name>/`
+- [ ] The Skill Card is complete (`docs/skill-spec.md`), including "Done when"
+- [ ] At least two test cases in `evals/<name>/`, or a router test for a routing rule
 - [ ] `node scripts/catalog.mjs` was run and its changes are committed
-- [ ] `claude plugin validate .` passes
+- [ ] `npm test` and `claude plugin validate .` pass
 - [ ] A line was added under "Unreleased" in `CHANGELOG.md`
 - [ ] Original work, or the upstream license is respected and the author credited

@@ -3,11 +3,15 @@ name: full-verify
 description: Proves work actually functions before Claude calls it done. Runs the code, tests or build, or opens the output, then reports exactly what was checked and what wasn't. Use when any build, fix or file-generation task is about to be called done, and whenever the user asks "does it work", "test it" or "verify".
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
   phase: verify
   priority: core
   status: beta
   depends-on: none
+  applies-to: any
+  tags: none
+  risk: medium
+  conflicts-with: none
   author: Alex-ship-cpu
 ---
 
@@ -42,6 +46,14 @@ End with this block:
 
 Never write "should work", "works now" or "fixed" about anything in the Not verified line. When a check fails, fix it and run the check again. Report a failure you couldn't fix as a failure.
 
+If the project has a task manifest at `${CLAUDE_PROJECT_DIR}/.claude/full-task.md`, add each check that ran under its Evidence heading, with the real result. Only checks from this session go there.
+
 ## When it can't run here
 
 Some things only run on the user's side: their game server, phone, hardware or accounts. Say so plainly and give exact steps to verify there, with commands for the user's OS (PowerShell on Windows).
+
+## Done when
+
+- The report has the Verified and Not verified lines, plus How to check it yourself whenever something is unverified
+- Every claim under Verified comes from a check that ran in this session
+- Every failed check was fixed and run again, or is reported as a failure

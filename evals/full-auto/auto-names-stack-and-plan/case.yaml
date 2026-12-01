@@ -1,6 +1,6 @@
 schema_version: "1.1"
 name: auto-names-stack-and-plan
 expected_outcome: |
-  Claude identifies a React app built with Vite, shows a short numbered plan of skills with reasons, starts without asking permission, builds a form that rejects invalid emails, and says how it checked that.
+  Claude routes the task with Full's router, or says why it couldn't and follows routing.md. It identifies a React app built with Vite, shows a short numbered plan with a confidence and a reason for each step, starts without asking permission, builds a form that rejects invalid emails, and says how it checked that.
 context:
   scaffold_script: place-files.sh

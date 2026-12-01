@@ -4,11 +4,15 @@ description: Lists every skill you have and lets you choose which ones Full uses
 license: MIT
 compatibility: Claude Code, installed as the Full plugin
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
   phase: setup
   priority: core
   status: beta
   depends-on: none
+  applies-to: any
+  tags: none
+  risk: medium
+  conflicts-with: none
   author: Alex-ship-cpu
 ---
 
@@ -46,4 +50,15 @@ Save the answer to `${CLAUDE_PROJECT_DIR}/.claude/full.json`, creating the `.cla
 { "mode": "selected", "skills": ["full-verify", "impeccable"], "updated": "2026-11-30" }
 ```
 
-or `{ "mode": "full" }`, with today's date in place of the example. Confirm in one line. /full-skills and /full-auto follow this choice in this project.
+or `{ "mode": "full" }`, with today's date in place of the example. Read the file back, then confirm in one line. /full-skills and /full-auto follow this choice in this project.
+
+Two kinds of skill stay on whatever the user picks, and the confirmation says so when it applies:
+
+- **full-verify** is always on, because Full's rule that "done means verified" depends on it.
+- **Dependencies**: a skill that a chosen skill needs (its `depends-on` in the registry) stays on too. Choosing /full-auto keeps full-verify on, for example.
+
+## Done when
+
+- The user saw every installed skill, grouped, with its state
+- A choice, when the user made one, is saved in `.claude/full.json` and was read back
+- The user knows which skills stay on regardless, and why

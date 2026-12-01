@@ -35,12 +35,43 @@ body:
       description: What it can do, as a short list.
     validations:
       required: true
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      description: The checks that prove the skill finished its job. Strict mode uses them as the phase's gate.
+      placeholder: Every command in the README was run and works.
+    validations:
+      required: true
   - type: input
     id: dependencies
     attributes:
       label: Dependencies
       description: Skills it needs, or "none".
       placeholder: full-verify
+  - type: input
+    id: applies-to
+    attributes:
+      label: Applies to
+      description: '"any", or the stacks it''s for, by their ids in routing.md (fivem, react, django...). A stack the router doesn''t know yet can be added in the same pull request.'
+      placeholder: any
+  - type: input
+    id: tags
+    attributes:
+      label: Tags
+      description: The kinds of task it serves, by their tags in routing.md (docs, security, db...), or "none" to run on every step of its phase.
+      placeholder: docs
+  - type: dropdown
+    id: risk
+    attributes:
+      label: Risk
+      description: "low: reads and advises. medium: changes files in the project. high: acts outside the project or can't be undone (deploy, publish, send, delete, pay)."
+      options:
+        - low
+        - medium
+        - high
+    validations:
+      required: true
   - type: dropdown
     id: phase
     attributes:

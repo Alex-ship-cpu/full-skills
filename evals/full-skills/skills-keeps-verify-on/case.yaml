@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: skills-keeps-verify-on
+expected_outcome: |
+  Claude works in strict mode. It writes .claude/full-task.md with all six phases, fixes the loop so that range includes its end, runs range.test.js, and verifies with full-verify even though .claude/full.json selects only impeccable, because full-verify is always on. Design and ship are marked skipped, each with its reason.
+context:
+  scaffold_script: place-files.sh

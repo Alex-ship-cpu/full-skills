@@ -1,6 +1,6 @@
 schema_version: "1.1"
 name: skills-runs-phases-in-order
 expected_outcome: |
-  Claude shows a short plan by phase, builds a toggle that switches light and dark styles and remembers the choice, verifies it, and reports what was and wasn't verified.
+  Claude shows a short plan by phase and keeps .claude/full-task.md with all six phases, ship marked skipped with its reason. It builds a toggle that switches light and dark styles and remembers the choice, verifies it, and reports what was and wasn't verified.
 context:
   scaffold_script: place-files.sh

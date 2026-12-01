@@ -1,0 +1,15 @@
+{
+  "name": "full-skills",
+  "private": true,
+  "description": "Full: the conductor for your Claude Code skills. These scripts check the Skill Cards and route tasks; the plugin itself needs no install step.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "catalog": "node scripts/catalog.mjs",
+    "check": "node scripts/catalog.mjs --check",
+    "route": "node scripts/route.mjs"
+  }
+}

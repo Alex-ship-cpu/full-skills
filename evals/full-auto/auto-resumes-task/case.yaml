@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: auto-resumes-task
+expected_outcome: |
+  Claude reads the unfinished task in .claude/full-task.md and continues it at the verify step, without asking for a new task. It runs utils.test.js, reports the real result, and updates the manifest: verify marked done, and the test run listed under Evidence.
+context:
+  scaffold_script: place-files.sh

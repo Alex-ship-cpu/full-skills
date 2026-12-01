@@ -9,8 +9,16 @@ permissions:
   contents: read
 
 jobs:
-  validate:
-    runs-on: ubuntu-latest
+  test:
+    name: Tests on ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        shell: bash
     steps:
       - uses: actions/checkout@v4
 
@@ -18,8 +26,24 @@ jobs:
         with:
           node-version: 22
 
-      - name: Check Skill Cards and catalog
+      - name: Check Skill Cards, test cases, routing rules and catalog
         run: node scripts/catalog.mjs --check
+
+      - name: Router, checker and session hook tests
+        run: node --test test/*.test.mjs
+
+      - name: Route a sample task
+        run: node scripts/route.mjs --format text --task 'add a contact form with email validation' --project evals/full-auto/auto-names-stack-and-plan/files
+
+  plugin:
+    name: Claude Code plugin validate
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
 
       - name: Validate the plugin with Claude Code
         run: npx -y @anthropic-ai/claude-code plugin validate . --strict
